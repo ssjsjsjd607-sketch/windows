@@ -63,7 +63,7 @@ on:
 
       adapter:
         description: Network adapter exposed to Windows
-        required: false
+        required: true
         default: ""
         type: string
 
@@ -100,7 +100,7 @@ on:
       minimum_reboots:
         description: Minimum required reboot count
         required: false
-        default: 1
+        default: 0
         type: number
 
       boot_loop_limit:
